@@ -5,7 +5,7 @@
 📍 Hyderabad, India &nbsp;|&nbsp; 🟢 Open to AI/ML and software engineering roles
  
 [![Portfolio](https://img.shields.io/badge/Portfolio-siddardhashayini.github.io-DD9152)](https://siddardhashayini.github.io/SiddardhaShayini/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/siddardha-shayini-734639317/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/siddardha-shayini/)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-SiddardhaShayini-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/SiddardhaShayini)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=eQvxPZIAAAAJ)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0002--6909--073X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0002-6909-073X)
@@ -18,7 +18,8 @@
 * 🔬 **Focus:** Local-first, privacy-preserving AI: deterministic security boundaries for agent tool calls, fine-tuning small models (QLoRA), serving them as GGUF on CPU-only hardware, and wrapping them in reliable agent runtimes (tool calling, persistent memory, context management).
 * 🛠️ **Currently building:** [**Actentra — Deterministic AI Agent Security Layer**](https://github.com/SiddardhaShayini/Actentra).
 * 🏅 **Recognition:** OlaiEdge is indexed in the [XERJ Corpus Hub](https://hub.xerj.org/contributors/SiddardhaShayini), an open-source reference library for AI coding agents.
-* 🎓 **Education:** B.Tech in CSE (AI & ML), Vignan Institute of Technology and Science, Hyderabad (2022–2026).
+* 🎓 **Education:** B.Tech, Computer Science & Engineering (AI & ML), Vignan Institute of Technology and Science, Hyderabad (2022–2026).
+* ☁️ **Internship:** Artificial Intelligence and Cloud Computing Intern at Edunet Foundation (Nov–Dec 2026), working on Agentic AI, IBM Cloud and IBM BoB; developed an AI-powered Resume Analyzer using Watson models.
 * 👀 **Interests:** Applied AI, Agentic AI, AI agent security, Local LLMs, NLP, Computer Vision, MLOps.
 ---
  
@@ -26,7 +27,7 @@
  
 | Project | What it is | Stack |
 |---|---|---|
-| 🛡️ **[Actentra — Deterministic AI Agent Security Layer](https://github.com/SiddardhaShayini/Actentra)** *(actively developing · Open Source)* | Lightweight, local-first **deterministic execution boundary for AI agents**. Sits between any model or agent framework and real tools (files, databases, HTTP). *Intelligence proposes. Actentra decides.* Now includes:<br>• **Deterministic policy enforcement** with zero LLM dependency<br>• **Persistent, hash-bound human approvals** (single-use, TTL-bound)<br>• **Tamper-evident, hash-chained audit receipts** with Ed25519-signed checkpoints<br>• **Session taint tracking** for indirect prompt injection<br>• **Scoped filesystem, SQLite and HTTP executors** with SSRF defence<br>• **MCP proxy with schema pinning**<br>• **Cryptographic capability warrants** for subagents *(experimental)*<br>• **Offline operator console, policy simulation and audit reporting**<br>• **32 documented agent incidents** with replay | Python, YAML policies, SQLite WAL, MCP, Ed25519, Typer CLI |
+| 🛡️ **[Actentra — Deterministic AI Agent Security Layer](https://github.com/SiddardhaShayini/Actentra)** *(actively developing · Open Source)* | Lightweight, local-first, in-process **execution boundary for AI agents**. Canonicalizes tool calls, evaluates deterministic YAML policies and risk tags, enforces hash-bound approvals, verifies postconditions, scopes filesystem/HTTP/SQLite access, and records tamper-evident receipts in SQLite WAL. Includes agent-framework adapters and MCP integrations, secret handling, identity controls, and crash-resilient lifecycle management. No LLM is in the enforcement path. *Intelligence proposes. Actentra decides.* | Python, YAML policies, SQLite WAL, MCP, agent-framework adapters |
 | ⚡ **[OlaiEdge](https://github.com/SiddardhaShayini/OlaiEdge)** *(formerly FastAgent · Open Source, MIT)* | Headless, drop-in local LLM runtime (SDK + background daemon) for desktop apps. Cuts steady-state prompt latency from **~3,500 ms to ~73 ms** on a CPU-only, 8 GB machine with **zero OOM failures** in long tool loops. Adds a RAM-budget enforcer, process watchdog, multi-tab slot cache, and offline signed licensing; **26 tests**. **Indexed in the [XERJ Corpus Hub](https://hub.xerj.org/contributors/SiddardhaShayini).** [Paper](https://doi.org/10.5281/zenodo.22918273) | Python, llama.cpp, LCP slot caching, 8-bit KV-cache quantization, GBNF, Electron/Tauri/Flutter SDKs |
 | 🛠️ **[TAEL-Agent](https://github.com/SiddardhaShayini/TAEL_Agent)** · [🤗 Model](https://huggingface.co/SiddardhaShayini/TAEL_Agent) | Privacy-preserving local autonomous SWE agent. IBM Granite 3.1 2B Instruct fine-tuned with QLoRA on a 29,900-sample, three-phase curriculum, deployed as a 4-bit GGUF. Runtime has 9-category task routing, 10 sandboxed workspace tools, four-pillar persistent memory, and context-budget management. VS Code extension with refactoring, diff previews, and autonomous tool execution. **8/8 benchmark-domain passes** in the reported evaluation suite. | QLoRA, GGUF, Ollama, TypeScript, VS Code API |
 | 🧠 **[HERM4AI](https://github.com/SiddardhaShayini/HERM4AI)** *(Open Source, MIT)* | Human-like Evolving & Reasoning Memory for AI: a model-free cognitive memory architecture for LLM agents (valid-time store, 7-slot working memory, associative knowledge graph, sleep-phase consolidation, ACT-R arbitration, Q-MIA provenance). Shows flat vector RAG suffers temporal inversion (41.7% obsolete retrievals), dual collapse (9.0% top-1 at 10k passages), and prompt poisoning (33–40% hallucination); HERM4AI reaches **100% on 7 benchmark suites at <2 ms CPU latency**; **36 tests**. [Paper](https://zenodo.org/records/23978209) | Python, SQLite, Knowledge Graphs, ACT-R |
@@ -74,6 +75,7 @@ Full list in the [portfolio archive](https://siddardhashayini.github.io/Siddardh
 ### 🤝 Open Source
  
 * **Actentra**, **OlaiEdge**, **TAEL-Agent**, **HERM4AI** and **StrataSLM:** Creator and maintainer. OlaiEdge is indexed in the [XERJ Corpus Hub](https://hub.xerj.org/contributors/SiddardhaShayini).
+* **[OpenAgentHQ/openagent-eval](https://github.com/OpenAgentHQ/openagent-eval):** Added a `SafetyMetric` using `NLIJudge`, with a lightweight regex fallback, registry/export support, and unit tests ([PR #403 merged](https://github.com/OpenAgentHQ/openagent-eval/pull/403)).
 * **[sklearn-genetic-opt](https://github.com/rodrigo-arenas/Sklearn-genetic-opt):** Contributor. Documented parallel processing with `n_jobs` in `GASearchCV` (PR #178 merged, resolving Issue #152).
 ---
  
@@ -82,10 +84,10 @@ Full list in the [portfolio archive](https://siddardhashayini.github.io/Siddardh
 | Area | Tools |
 |---|---|
 | **Languages** | Python, TypeScript, JavaScript, Java, C, C++, SQL |
-| **AI/ML & Vision** | LLMs, Agentic AI, LLM Fine-Tuning (QLoRA/LoRA), RAG, NLP, Computer Vision, scikit-learn, TensorFlow, YOLOv12n, BoT-SORT, Kalman Filter, Vector Embeddings, Knowledge Graphs, Hybrid Retrieval (BM25 + Vector, RRF), Bi-Temporal Memory |
+| **AI/ML & Vision** | LLMs, Agentic AI, IBM Watson AI models, LLM Fine-Tuning (QLoRA/LoRA), RAG, NLP, Computer Vision, scikit-learn, TensorFlow, YOLOv12n, BoT-SORT, Kalman Filter, Vector Embeddings, Knowledge Graphs, Hybrid Retrieval (BM25 + Vector, RRF), Bi-Temporal Memory |
 | **LLM & Agent Systems** | Ollama, llama.cpp, GGUF, KV-Cache Quantization, Prompt Caching, Grammar-Constrained Decoding (GBNF), Tool Calling, Function Calling, Persistent Agent Memory, ReAct, Deterministic Agent Runtimes, OpenAI-Compatible APIs |
 | **AI Agent Security** | Policy-as-Code (YAML), Prompt-Injection Defense, Taint Tracking, Least-Privilege Execution, Human-in-the-Loop Approvals, Tamper-Evident Audit Logs, Model Context Protocol (MCP), SSRF Defense, Ed25519 Signing, Fail-Closed Design |
-| **Frameworks & Tools** | FastAPI, Flask, LangChain, LangGraph, React, Node.js, Streamlit, LanceDB, ChromaDB, SQLite (WAL / FTS5 / sqlite-vec), ONNX Runtime, asyncio, Typer, pytest / Hypothesis, Ruff / Mypy, GitHub Actions, uv, Hugging Face, Git/GitHub, VS Code Extension Development, REST APIs |
+| **Frameworks & Tools** | IBM Cloud, IBM BoB, Cloud Computing, FastAPI, Flask, LangChain, LangGraph, React, Node.js, Streamlit, LanceDB, ChromaDB, SQLite (WAL / FTS5 / sqlite-vec), ONNX Runtime, asyncio, Typer, pytest / Hypothesis, Ruff / Mypy, GitHub Actions, uv, Hugging Face, Git/GitHub, VS Code Extension Development, REST APIs |
  
 ---
  
@@ -100,7 +102,7 @@ Full list in the [portfolio archive](https://siddardhashayini.github.io/Siddardh
  
 ### 📫 Get in Touch
  
-Open to AI/ML engineering and software roles: [LinkedIn](https://www.linkedin.com/in/siddardha-shayini-734639317/) · [Email](mailto:siddardhashayini3@gmail.com) · [Portfolio](https://siddardhashayini.github.io/SiddardhaShayini/)
+Open to AI/ML engineering and software roles: [LinkedIn](https://www.linkedin.com/in/siddardha-shayini/) · [Email](mailto:siddardhashayini3@gmail.com) · [Portfolio](https://siddardhashayini.github.io/SiddardhaShayini/)
  
 ---
  
