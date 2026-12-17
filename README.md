@@ -19,7 +19,6 @@
 * 🛠️ **Currently building:** [**Actentra — Deterministic AI Agent Security Layer**](https://github.com/SiddardhaShayini/Actentra).
 * 🏅 **Recognition:** OlaiEdge is indexed in the [XERJ Corpus Hub](https://hub.xerj.org/contributors/SiddardhaShayini), an open-source reference library for AI coding agents.
 * 🎓 **Education:** B.Tech, Computer Science & Engineering (AI & ML), Vignan Institute of Technology and Science, Hyderabad (2022–2026).
-* ☁️ **Internship:** Artificial Intelligence and Cloud Computing Intern at Edunet Foundation (Nov–Dec 2026), working on Agentic AI, IBM Cloud and IBM BoB; developed an AI-powered Resume Analyzer using Watson models.
 * 👀 **Interests:** Applied AI, Agentic AI, AI agent security, Local LLMs, NLP, Computer Vision, MLOps.
 ---
  
@@ -76,7 +75,7 @@ Full list in the [portfolio archive](https://siddardhashayini.github.io/Siddardh
  
 * **Actentra**, **OlaiEdge**, **TAEL-Agent**, **HERM4AI** and **StrataSLM:** Creator and maintainer. OlaiEdge is indexed in the [XERJ Corpus Hub](https://hub.xerj.org/contributors/SiddardhaShayini).
 * **[OpenAgentHQ/openagent-eval](https://github.com/OpenAgentHQ/openagent-eval):** Added a `SafetyMetric` using `NLIJudge`, with a lightweight regex fallback, registry/export support, and unit tests ([PR #403 merged](https://github.com/OpenAgentHQ/openagent-eval/pull/403)).
-* **[sklearn-genetic-opt](https://github.com/rodrigo-arenas/Sklearn-genetic-opt):** Contributor. Documented parallel processing with `n_jobs` in `GASearchCV` (PR #178 merged, resolving Issue #152).
+* **[sklearn-genetic-opt](https://github.com/rodrigo-arenas/Sklearn-genetic-opt):** Contributor. Documented parallel processing with `n_jobs` in `GASearchCV` ([PR #178 merged](https://github.com/rodrigo-arenas/Sklearn-genetic-opt/pull/178), resolving Issue #152).
 ---
  
 ### 🛠️ Tech Stack & Skills
